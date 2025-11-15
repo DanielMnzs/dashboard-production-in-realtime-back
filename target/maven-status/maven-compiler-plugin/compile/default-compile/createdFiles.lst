@@ -1,0 +1,13 @@
+com\example\workinsights\dto\DashboardSummaryDTO.class
+com\example\workinsights\entity\PerformancePrediction.class
+com\example\workinsights\repository\PerformancePredictionRepository.class
+com\example\workinsights\service\PerformancePredictionService.class
+com\example\workinsights\dto\EmployeePredictionDTO.class
+com\example\workinsights\entity\Task.class
+com\example\workinsights\controller\DashboardController.class
+com\example\workinsights\entity\WorkSession.class
+com\example\workinsights\repository\EmployeeRepository.class
+com\example\workinsights\entity\Employee.class
+com\example\workinsights\repository\WorkSessionRepository.class
+com\example\workinsights\WorkInsightsApplication.class
+com\example\workinsights\repository\TaskRepository.class

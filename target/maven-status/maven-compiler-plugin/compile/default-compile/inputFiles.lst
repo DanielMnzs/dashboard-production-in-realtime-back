@@ -1,0 +1,13 @@
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\dto\DashboardSummaryDTO.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\WorkInsightsApplication.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\entity\Employee.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\entity\PerformancePrediction.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\repository\TaskRepository.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\service\PerformancePredictionService.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\controller\DashboardController.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\repository\EmployeeRepository.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\entity\Task.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\dto\EmployeePredictionDTO.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\repository\PerformancePredictionRepository.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\entity\WorkSession.java
+C:\Users\Daniel\Documents\production-of-users\dashboard-production-in-realtime-back\src\main\java\com\example\workinsights\repository\WorkSessionRepository.java
